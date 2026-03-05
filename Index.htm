@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechTalent Recruitment Agency</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        section {
+            padding: 60px 0;
+        }
+        section:nth-child(even) {
+            background: #f9f9f9;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #444;
+        }
+        .founder-card {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .feedback-card {
+            background: white;
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .feedback-author {
+            margin-top: 15px;
+            font-weight: bold;
+            color: #667eea;
+        }
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .pricing-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .pricing-card.featured {
+            border: 2px solid #667eea;
+            transform: scale(1.05);
+        }
+        .price {
+            font-size: 2em;
+            color: #667eea;
+            margin: 20px 0;
+        }
+        .advantages {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .advantage-item {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .contacts {
+            text-align: center;
+        }
+        .contact-info {
+            font-size: 1.2em;
+            margin: 20px 0;
+        }
+        .contact-info p {
+            margin: 10px 0;
+        }
+        .social-links {
+            margin-top: 30px;
+        }
+        .social-links a {
+            display: inline-block;
+            margin: 0 10px;
+            padding: 10px 20px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .social-links a:hover {
+            background: #764ba2;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 2em; }
+            .pricing-card.featured { transform: none; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>TechTalent Recruitment Agency</h1>
+            <p class="subtitle">Your personal Global Technical Headhunters with AI recruitment expertise</p>
+        </div>
+    </header>
+
+    <section>
+        <div class="container">
+            <h2>Our partners & clients</h2>
+            <p style="text-align: center;">Our clients, partners and friends. We will be glad to provide the best technical recruitment service, we can, when you join us!</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>CEO & Founder Anna P</h2>
+            <div class="founder-card">
+                <p>Anna is a Technical Recruitment Expert, with 12+ years experience at Deutsche Bank, Samsung, Huawei etc., has expertise in ai, blockchain recruitment, fintech, medtech, telecom recruitment etc. Hired AI Lab Directors, Project & Product Managers, Team Leaders, Senior Developers: Python, C/C++, Java, Java Script, React.Native etc, Researchers AI, ML,DL, CV, NLP and others.</p>
+                <div style="margin-top: 20px;">
+                    <a href="#" style="margin-right: 15px;">Telegram</a>
+                    <a href="#" style="margin-right: 15px;">WhatsApp</a>
+                    <a href="#">Email</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Feedbacks</h2>
+            
+            <div class="feedback-card">
+                <p>"I've known Anna since she joined Samsung in late 2017. In short time she did an outstanding job of staffing the newly formed Samsung AI Center in Moscow... Anna is a very energetic and professional person who has distinctly personal approach in her work."</p>
+                <p class="feedback-author">Nevidomskii Aleksei, PHD - AI Lab Director, Huawei</p>
+            </div>
+
+            <div class="feedback-card">
+                <p>"Anna is an excellent result oriented professional, always striving to achieve the best results. I worked with Anna on building the new team at Huawei in Moscow during the pandemic lockdown and her help was invaluable."</p>
+                <p class="feedback-author">Kravets Aleksey - Team Leader, Nvidia</p>
+            </div>
+
+            <div class="feedback-card">
+                <p>"I have been working with Anna since 2018... She headhunted all data scientists, researchers, and engineers from scratch. And I must say, those were awesome hires!"</p>
+                <p class="feedback-author">Nikolenko Sergey, PHD - CEO & Founder Neuromation</p>
+            </div>
+
+            <div class="feedback-card">
+                <p>"I can characterize Anna P as a professional with outstanding communication and negotiation skills. Thanks to one call from Anna, I became interested in the proposed position and received an offer a week later. Fast and efficient!"</p>
+                <p class="feedback-author">Grebenkin Sergey - Software Development Manager, Align Technology, USA</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Our Recruitment Service prices</h2>
+            <p style="text-align: center; margin-bottom: 20px;">Our memberships will be the best value for your money and offer some additional benefits</p>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Technical & AI Recruitment</h3>
+                    <ul style="list-style: none; margin: 20px 0;">
+                        <li>✓ Access to all CVs in Project's data base</li>
+                        <li>✓ Contact with a personal Tech Recruiter</li>
+                        <li>✓ Each position closing in 2-4 weeks</li>
+                        <li>✓ Monthly Reporting</li>
+                    </ul>
+                    <p class="price">15% / person</p>
+                    <p>1-time 1800$ prepayment</p>
+                </div>
+
+                <div class="pricing-card featured">
+                    <h3>Premium 30 days</h3>
+                    <ul style="list-style: none; margin: 20px 0;">
+                        <li>✓ Access to all CVs in Project's data base</li>
+                        <li>✓ Contact with a personal Tech Recruiter 24/7</li>
+                        <li>✓ 25-35 CVs sent, 15-20 interviews/month</li>
+                        <li>✓ 2-5 job offers /per month</li>
+                    </ul>
+                    <p class="price">$4000 / per month</p>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>Startup Premium 30 days</h3>
+                    <ul style="list-style: none; margin: 20px 0;">
+                        <li>✓ All Premium features +</li>
+                        <li>✓ 100+ contacted candidates in data base</li>
+                        <li>✓ All social media promotion</li>
+                        <li>✓ Online-events</li>
+                    </ul>
+                    <p class="price">$5100 / per month</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Our Advantages</h2>
+            <div class="advantages">
+                <div class="advantage-item">✓ We are Technical Headhunters, We know our target</div>
+                <div class="advantage-item">✓ We can do technical recruitment for Russia, Europe, Asia, the USA</div>
+                <div class="advantage-item">✓ We have 12+ years of experience in Technical Recruitment</div>
+                <div class="advantage-item">✓ Our experience at Samsung, Huawei, Yandex, Google, Mail.ru, Skoltech</div>
+                <div class="advantage-item">✓ Our team includes programmers and mathematicians</div>
+                <div class="advantage-item">✓ We know our candidates and clients personally</div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container contacts">
+            <h2>Our contacts</h2>
+            <div class="contact-info">
+                <p>📞 +79031827484</p>
+                <p>✉️ Perovaan.hr@gmail.com</p>
+                <p>👤 CEO & Founder Anna P</p>
+            </div>
+            <div class="social-links">
+                <a href="#">Telegram</a>
+                <a href="#">WhatsApp</a>
+                <a href="#">Email</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 TechTalent Recruitment Agency. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
